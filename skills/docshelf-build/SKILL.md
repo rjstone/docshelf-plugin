@@ -5,7 +5,7 @@ compatibility: Network access to fetch from a docs site; pairs with the docshelf
 license: MIT
 metadata:
   author: Robert Stone
-  source: https://github.com/rjstone/agent-skills
+  source: https://github.com/rjstone/docshelf-plugin
   version: "0.5.0"
 ---
 

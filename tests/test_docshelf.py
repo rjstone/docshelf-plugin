@@ -23,12 +23,6 @@ import unittest
 from unittest import mock
 from typing import Dict, List, Optional, Tuple
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _select import selected  # noqa: E402
-
-if not selected("docshelf"):
-    raise unittest.SkipTest("docshelf not selected (SKILLS)")
-
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILL = os.path.join(REPO_ROOT, "skills", "docshelf")
 SCRIPT = os.path.join(SKILL, "scripts", "docshelf.py")
@@ -2955,8 +2949,10 @@ class HelpTests(unittest.TestCase):
 
     def test_skill_md_not_larger(self):
         # 6,398 at 0.7.3; phases 1 and 2 must not grow it past 0.7.4's size
+        # (6,002), plus 3 bytes for the longer metadata.source URL after the
+        # move from agent-skills to docshelf-plugin
         self.assertLessEqual(os.path.getsize(os.path.join(SKILL, "SKILL.md")),
-                             6002)
+                             6005)
 
     def test_skill_md_keeps_reference_links(self):
         text = self._skill_md()

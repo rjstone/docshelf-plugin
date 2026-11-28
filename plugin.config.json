@@ -1,14 +1,25 @@
 {
-  "name": "harness-plugin-template",
-  "displayName": "Harness Plugin Template",
+  "name": "docshelf",
+  "displayName": "docshelf",
   "version": "0.1.0",
-  "description": "Template for one coding-agent plugin that installs into Claude Code, Codex, Copilot, Cursor, Antigravity, Gemini CLI, opencode, Pi and other harnesses, and through npx skills.",
-  "shortDescription": "One plugin for every harness",
-  "author": { "name": "rjstone", "url": "https://github.com/rjstone" },
-  "homepage": "https://github.com/rjstone/harness-plugin-template",
-  "repository": "https://github.com/rjstone/harness-plugin-template",
+  "description": "Offline, version-pinned documentation for coding agents: search and read DevDocs documentation and Dash/Zeal docsets with your own notes (docshelf), and build trimmed docvols from Sphinx, Doxygen and llms.txt sites (docshelf-build). Stdlib Python, CLI or MCP server.",
+  "shortDescription": "Offline docs for agents",
+  "author": {
+    "name": "rjstone",
+    "url": "https://github.com/rjstone"
+  },
+  "homepage": "https://github.com/rjstone/docshelf-plugin",
+  "repository": "https://github.com/rjstone/docshelf-plugin",
   "license": "MIT",
-  "keywords": ["template", "skills", "agent-plugins"],
+  "keywords": [
+    "documentation",
+    "offline",
+    "devdocs",
+    "dash",
+    "zeal",
+    "mcp",
+    "skills"
+  ],
   "icon": "assets/icon.png",
   "category": "Developer Tools",
   "harnesses": {

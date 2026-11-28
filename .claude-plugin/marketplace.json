@@ -1,14 +1,14 @@
 {
-  "name": "harness-plugin-template",
+  "name": "docshelf",
   "owner": {
     "name": "rjstone"
   },
-  "description": "Single-plugin marketplace for harness-plugin-template. The plugin is the repository root.",
+  "description": "Single-plugin marketplace for docshelf. The plugin is the repository root.",
   "plugins": [
     {
-      "name": "harness-plugin-template",
+      "name": "docshelf",
       "source": "./",
-      "description": "Template for one coding-agent plugin that installs into Claude Code, Codex, Copilot, Cursor, Antigravity, Gemini CLI, opencode, Pi and other harnesses, and through npx skills."
+      "description": "Offline, version-pinned documentation for coding agents: search and read DevDocs documentation and Dash/Zeal docsets with your own notes (docshelf), and build trimmed docvols from Sphinx, Doxygen and llms.txt sites (docshelf-build). Stdlib Python, CLI or MCP server."
     }
   ]
 }

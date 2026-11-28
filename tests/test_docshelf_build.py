@@ -17,12 +17,6 @@ import zlib
 from unittest import mock
 from typing import List, Tuple
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _select import selected  # noqa: E402
-
-if not selected("docshelf-build"):
-    raise unittest.SkipTest("docshelf-build not selected (SKILLS)")
-
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILL = os.path.join(REPO_ROOT, "skills", "docshelf-build")

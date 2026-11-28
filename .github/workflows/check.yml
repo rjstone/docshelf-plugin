@@ -16,6 +16,8 @@ jobs:
           node-version: 22
       - name: Generator tests
         run: npm test
+      - name: docshelf skill tests (Python stdlib)
+        run: python3 -m unittest discover -s tests -v
       - name: Generated files are up to date
         run: node scripts/build.ts --check
       - name: Type-check the generator and tests

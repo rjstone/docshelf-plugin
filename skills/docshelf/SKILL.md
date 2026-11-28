@@ -5,7 +5,7 @@ compatibility: Network access only for sources, install and update; Python sqlit
 license: MIT
 metadata:
   author: Robert Stone
-  source: https://github.com/rjstone/agent-skills
+  source: https://github.com/rjstone/docshelf-plugin
   version: "0.9.0"
   credits: "DevDocs, devdocs-mcp, Zeal"
 ---
