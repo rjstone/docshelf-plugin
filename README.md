@@ -1,25 +1,29 @@
-# docshelf
+# docshelf-plugin
 
 Offline, version-pinned documentation for coding agents. Instead of guessing an API from
 memory, an agent searches and reads the exact docs for the version you use, with your own
 notes beside them.
 
-- **docshelf** - search and read [DevDocs](https://devdocs.io) documentation and Dash/Zeal
-  docsets offline, from the command line or as an MCP server. The plugin registers the server (`docshelf`)
-  in every harness that takes plugin MCP servers; it needs `python3` on `PATH`.
+- **docshelf** - search and read [DevDocs](https://devdocs.io) documentation offline, from
+  the command line or as an MCP server. The plugin registers the server (`docshelf`)
+  in every harness that takes plugin MCP servers; it needs `python3` on `PATH`. Can
+  optionally use Dash/Zeal docs you already have installed.
 - **docshelf-build** - build a trimmed docvol from a documentation site that is not on DevDocs:
   Sphinx `objects.inv`, Doxygen HTML or an `llms.txt` page list. Reference pages are kept in
   full, guides become stubs with a live link.
 
-Both are Python standard library only: no install step beyond Python 3.
+Both are Python standard library only: no requirement beyond Python 3.
 
 ## Install
 
 | Harness | Command |
 |---|---|
-| Claude Code | `/plugin marketplace add rjstone/docshelf-plugin`, then `/plugin install docshelf-plugin@docshelf-plugin` |
-| Claude Code (2.1.275+) | `/plugin install docshelf-plugin --marketplace rjstone/docshelf-plugin` |
-| OpenAI Codex | `codex plugin marketplace add rjstone/docshelf-plugin` |
+| Claude Code | `/plugin marketplace add rjstone/plugin-marketplace`, then `/plugin install docshelf-plugin@rjstone` |
+| Claude Code (2.1.275+) | `/plugin install docshelf-plugin --marketplace rjstone/plugin-marketplace` |
+| OpenAI Codex | `codex plugin marketplace add rjstone/plugin-marketplace` |
+| Pi | `pi install git:github.com/rjstone/docshelf-plugin@vX.Y.Z` |
+| opencode (skills) | add `https://raw.githubusercontent.com/rjstone/docshelf-plugin/main/skills/` to `skills` in `opencode.json` |
+| `npx skills` | `npx skills add rjstone/docshelf-plugin` (doesn't add the MCP server to the harness config but does install the code for it)|
 | GitHub Copilot CLI | `copilot plugin install rjstone/docshelf-plugin` |
 | VS Code | add `"rjstone/docshelf-plugin"` to the `chat.plugins.marketplaces` setting |
 | Google Antigravity | `agy plugin install https://github.com/rjstone/docshelf-plugin` |
@@ -27,19 +31,8 @@ Both are Python standard library only: no install step beyond Python 3.
 | Qwen Code | `qwen extensions install rjstone/docshelf-plugin` |
 | Factory Droid | `droid plugin marketplace add rjstone/docshelf-plugin`, then `droid plugin install docshelf-plugin@docshelf-plugin` |
 | Devin | `devin plugins install rjstone/docshelf-plugin` |
-| Pi | `pi install git:github.com/rjstone/docshelf-plugin@vX.Y.Z` |
-| opencode (skills) | add `https://raw.githubusercontent.com/rjstone/docshelf-plugin/main/skills/` to `skills` in `opencode.json` |
-| `npx skills` | `npx skills add rjstone/docshelf-plugin` |
 
 Other harnesses: see the install table in [`AGENTS.md`](AGENTS.md).
-
-## Development
-
-The skills moved here, with their history, from
-[rjstone/agent-skills](https://github.com/rjstone/agent-skills). Every harness manifest is
-generated from `plugin.config.json` (`node scripts/build.ts`). Tests: `npm test` (generator) and
-`python3 -m unittest discover -s tests` (skills). Layout and conventions are in
-[`AGENTS.md`](AGENTS.md).
 
 ## License
 
