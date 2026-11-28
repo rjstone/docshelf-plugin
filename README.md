@@ -26,6 +26,7 @@ Both are Python standard library only: no requirement beyond Python 3.
 |---|---|
 | Claude Code | `/plugin marketplace add rjstone/plugin-marketplace`, then `/plugin install docshelf@rjstone` |
 | Claude Code (2.1.275+) | `/plugin install docshelf --marketplace rjstone/plugin-marketplace` |
+| Claude Code, direct | `/plugin marketplace add rjstone/docshelf-plugin`, then `/plugin install docshelf@docshelf` |
 | OpenAI Codex | `codex plugin marketplace add rjstone/plugin-marketplace` |
 | Pi | `pi install git:github.com/rjstone/docshelf-plugin@vX.Y.Z` |
 | opencode (skills) | add `https://raw.githubusercontent.com/rjstone/docshelf-plugin/main/skills/` to `skills` in `opencode.json` |
@@ -38,12 +39,15 @@ Both are Python standard library only: no requirement beyond Python 3.
 | Factory Droid | `droid plugin marketplace add rjstone/docshelf-plugin`, then `droid plugin install docshelf@docshelf` |
 | Devin | `devin plugins install rjstone/docshelf-plugin` |
 
+Other harnesses: see the install table in [`AGENTS.md`](AGENTS.md).
+
 ### Renamed in 0.2.0
 
 The plugin was called `docshelf-plugin`. Installs under the old id `docshelf-plugin@rjstone` get no
 more updates: uninstall it and install `docshelf@rjstone`. Its skills are now `docshelf:<skill>`.
-
-Other harnesses: see the install table in [`AGENTS.md`](AGENTS.md).
+The MCP tool names changed too: they are now `mcp__plugin_docshelf_docshelf__*` (before:
+`mcp__plugin_docshelf-plugin_docshelf__*`), so permission rules or allow-lists that name the old
+tools need updating.
 
 ## License
 
