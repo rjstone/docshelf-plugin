@@ -1,4 +1,4 @@
-# docshelf-plugin
+# docshelf
 
 [![check](https://raw.githubusercontent.com/rjstone/docshelf-plugin/badges/check.svg)](https://github.com/rjstone/docshelf-plugin/actions/workflows/check.yml)
 ![tests](https://raw.githubusercontent.com/rjstone/docshelf-plugin/badges/tests.svg)
@@ -24,8 +24,8 @@ Both are Python standard library only: no requirement beyond Python 3.
 
 | Harness | Command |
 |---|---|
-| Claude Code | `/plugin marketplace add rjstone/plugin-marketplace`, then `/plugin install docshelf-plugin@rjstone` |
-| Claude Code (2.1.275+) | `/plugin install docshelf-plugin --marketplace rjstone/plugin-marketplace` |
+| Claude Code | `/plugin marketplace add rjstone/plugin-marketplace`, then `/plugin install docshelf@rjstone` |
+| Claude Code (2.1.275+) | `/plugin install docshelf --marketplace rjstone/plugin-marketplace` |
 | OpenAI Codex | `codex plugin marketplace add rjstone/plugin-marketplace` |
 | Pi | `pi install git:github.com/rjstone/docshelf-plugin@vX.Y.Z` |
 | opencode (skills) | add `https://raw.githubusercontent.com/rjstone/docshelf-plugin/main/skills/` to `skills` in `opencode.json` |
@@ -35,8 +35,13 @@ Both are Python standard library only: no requirement beyond Python 3.
 | Google Antigravity | `agy plugin install https://github.com/rjstone/docshelf-plugin` |
 | Gemini CLI | `gemini extensions install https://github.com/rjstone/docshelf-plugin` |
 | Qwen Code | `qwen extensions install rjstone/docshelf-plugin` |
-| Factory Droid | `droid plugin marketplace add rjstone/docshelf-plugin`, then `droid plugin install docshelf-plugin@docshelf-plugin` |
+| Factory Droid | `droid plugin marketplace add rjstone/docshelf-plugin`, then `droid plugin install docshelf@docshelf` |
 | Devin | `devin plugins install rjstone/docshelf-plugin` |
+
+### Renamed in 0.2.0
+
+The plugin was called `docshelf-plugin`. Installs under the old id `docshelf-plugin@rjstone` get no
+more updates: uninstall it and install `docshelf@rjstone`. Its skills are now `docshelf:<skill>`.
 
 Other harnesses: see the install table in [`AGENTS.md`](AGENTS.md).
 
