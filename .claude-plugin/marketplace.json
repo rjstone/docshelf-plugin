@@ -1,12 +1,12 @@
 {
-  "name": "docshelf",
+  "name": "docshelf-plugin",
   "owner": {
     "name": "rjstone"
   },
-  "description": "Single-plugin marketplace for docshelf. The plugin is the repository root.",
+  "description": "Single-plugin marketplace for docshelf-plugin. The plugin is the repository root.",
   "plugins": [
     {
-      "name": "docshelf",
+      "name": "docshelf-plugin",
       "source": "./",
       "description": "Offline, version-pinned documentation for coding agents: search and read DevDocs documentation and Dash/Zeal docsets with your own notes (docshelf), and build trimmed docvols from Sphinx, Doxygen and llms.txt sites (docshelf-build). Stdlib Python, CLI or MCP server."
     }

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "docshelf": {
+      "command": "python3",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/skills/docshelf/scripts/docshelf.py",
+        "--mcp"
+      ]
+    }
+  }
+}

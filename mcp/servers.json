@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "docshelf": {
+      "type": "stdio",
+      "command": "python3",
+      "args": ["{root}/skills/docshelf/scripts/docshelf.py", "--mcp"]
+    }
+  }
+}

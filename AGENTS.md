@@ -23,6 +23,11 @@ CI by `check.yml`). The plugin version (`plugin.config.json`) and each skill's
 `metadata.version` are separate: bump a skill's version when it changes, and the plugin's on
 release.
 
+The plugin is named `docshelf-plugin` (= the repo folder, as Gemini and Qwen expect), so its
+skills show as `docshelf-plugin:docshelf` in Claude Code. `mcp/servers.json` registers
+docshelf's MCP server as `docshelf`: `python3 {root}/skills/docshelf/scripts/docshelf.py --mcp`,
+no `{data}` (Gemini has none; docshelf uses its own default cache). The user, 2026-11-28.
+
 - `docshelf` - DevDocs documentation and read-only Dash/Zeal docsets
   offline: `search`, `show`, `toc`, `types`, `fts`, `suggest`, per-docvol
   notes, and `sources` / `install` / `update` fetching from devdocs.io
