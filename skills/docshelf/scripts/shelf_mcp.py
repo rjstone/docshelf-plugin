@@ -63,7 +63,7 @@ def _positional(p: shelf_cli.Param) -> bool:
 
 
 def _tool_params(c: shelf_cli.Command) -> List[shelf_cli.Param]:
-    if c.name == "notes":  # read-only over MCP: no --path
+    if c.name == "notes":  # no --path over MCP (it prints a server-side path); set and delete still write
         return [p for p in c.params if p.flags[0] != "--path"]
     return c.params
 

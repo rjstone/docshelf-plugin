@@ -235,7 +235,8 @@ def _decode(data: bytes) -> str:
 
 def read_search_index(get: Getter) -> DoxyIndex:
     """Entries from search/searchdata.js and the per-category, per-letter
-    search/<name>_<hex>.js files (never all_*). A missing or unreadable
+    search/<name>_<hex>.js files. The all_* files are read last, and only
+    for entries that no category listed. A missing or unreadable
     letter file is a warning; a missing searchdata.js or no entries at all
     is a DoxygenFormatError."""
     idx = DoxyIndex("search")

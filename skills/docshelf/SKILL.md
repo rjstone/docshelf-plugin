@@ -6,7 +6,7 @@ license: MIT
 metadata:
   author: Robert Stone
   source: https://github.com/rjstone/docshelf-plugin
-  version: "0.9.0"
+  version: "0.9.1"
   credits: "DevDocs, devdocs-mcp, Zeal"
 ---
 

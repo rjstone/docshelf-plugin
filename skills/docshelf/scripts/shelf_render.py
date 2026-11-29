@@ -1,5 +1,6 @@
 """HTML -> text blocks for docshelf: headings as '#' lines, <pre> fenced,
-list items as '- ', tables as ' | ' rows. Pure functions, stdlib only."""
+list items as '- ', tables as ' | ' rows. Pure functions; no third-party
+packages (the standard library and shelf_core)."""
 import re
 from dataclasses import dataclass
 from html.parser import HTMLParser

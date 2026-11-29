@@ -2,7 +2,7 @@
   "skills": [
     {
       "name": "docshelf",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "files": [
         "SKILL.md",
         "assets/allowlist.txt",
@@ -26,7 +26,7 @@
     },
     {
       "name": "docshelf-build",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "files": [
         "BUILD-doxygen.md",
         "BUILD-llmstxt.md",
