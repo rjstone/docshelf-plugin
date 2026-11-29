@@ -1,11 +1,12 @@
 # docshelf
 
+[![version](https://raw.githubusercontent.com/rjstone/docshelf-plugin/badges/version.svg)](https://github.com/rjstone/docshelf-plugin/releases)
+[![skills](https://raw.githubusercontent.com/rjstone/docshelf-plugin/badges/skills.svg)](https://github.com/rjstone/docshelf-plugin/tree/main/skills)
+[![skills.sh](https://skills.sh/b/rjstone/docshelf-plugin)](https://skills.sh/rjstone/docshelf-plugin)
 [![check](https://raw.githubusercontent.com/rjstone/docshelf-plugin/badges/check.svg)](https://github.com/rjstone/docshelf-plugin/actions/workflows/check.yml)
 ![tests](https://raw.githubusercontent.com/rjstone/docshelf-plugin/badges/tests.svg)
-[![version](https://raw.githubusercontent.com/rjstone/docshelf-plugin/badges/version.svg)](https://github.com/rjstone/docshelf-plugin/releases)
-![license](https://raw.githubusercontent.com/rjstone/docshelf-plugin/badges/license.svg)
 ![python](https://raw.githubusercontent.com/rjstone/docshelf-plugin/badges/python.svg)
-[![skills.sh](https://skills.sh/b/rjstone/docshelf-plugin)](https://skills.sh/rjstone/docshelf-plugin)
+![license](https://raw.githubusercontent.com/rjstone/docshelf-plugin/badges/license.svg)
 
 Offline, version-pinned documentation for coding agents. Instead of guessing an API from
 memory, an agent searches and reads the exact docs for the version you use, with your own

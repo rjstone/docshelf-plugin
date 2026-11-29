@@ -7,4 +7,9 @@ npm test
 node scripts/build.ts --check
 npm run typecheck
 python3 -m unittest discover -s tests -v
-if [ -n "${CI_BADGES:-}" ]; then echo 'python|python|3.x stdlib|blue' >> "$CI_BADGES"; fi
+# README badges: the number of skills, and the Python note (appended only in CI).
+if [ -n "${CI_BADGES:-}" ]; then
+  skills=$(find skills -mindepth 2 -maxdepth 2 -name SKILL.md | wc -l | tr -d ' ')
+  echo "skills|skills|$skills|blue" >> "$CI_BADGES"
+  echo 'python|python|3.x stdlib|blue|python' >> "$CI_BADGES"
+fi
