@@ -6,7 +6,7 @@ license: MIT
 metadata:
   author: Robert Stone
   source: https://github.com/rjstone/docshelf-plugin
-  version: "0.5.0"
+  version: "0.5.1"
 ---
 
 # docshelf-build

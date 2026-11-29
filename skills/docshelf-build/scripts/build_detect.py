@@ -74,8 +74,9 @@ def _candidates(src: str) -> Tuple[List[str], List[str], bool]:
 
 
 def detect(src: str, opener=None, sleep: Optional[Callable[[float], None]] = None) -> Detection:
-    """Look for objects.inv and llms.txt at src (a URL or local path) and
-    pick the build type: Sphinx first, then llms.txt, else none."""
+    """Look for objects.inv, a Doxygen index (search/ or menudata.js) and
+    llms.txt at src (a URL or local path) and pick the build type: Sphinx
+    first, then llms.txt, then Doxygen, else none."""
     invs, llmss, is_url = _candidates(src)
     fetch = open_url_source(opener=opener, sleep=sleep, delay=0.2) if is_url else None
     tried: List[Tuple[str, str]] = []
