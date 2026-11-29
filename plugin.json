@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "docshelf",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Offline, version-pinned documentation for coding agents: search and read DevDocs documentation and Dash/Zeal docsets with your own notes (docshelf), and build trimmed docvols from Sphinx, Doxygen and llms.txt sites (docshelf-build). Stdlib Python, CLI or MCP server.",
   "author": {
     "name": "rjstone",
