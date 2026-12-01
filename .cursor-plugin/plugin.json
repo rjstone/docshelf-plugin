@@ -3,8 +3,7 @@
   "version": "0.2.1",
   "description": "Offline, version-pinned documentation for coding agents: search and read DevDocs documentation and Dash/Zeal docsets with your own notes (docshelf), and build trimmed docvols from Sphinx, Doxygen and llms.txt sites (docshelf-build). Stdlib Python, CLI or MCP server.",
   "author": {
-    "name": "rjstone",
-    "url": "https://github.com/rjstone"
+    "name": "rjstone"
   },
   "homepage": "https://github.com/rjstone/docshelf-plugin",
   "repository": "https://github.com/rjstone/docshelf-plugin",
@@ -19,6 +18,6 @@
     "skills"
   ],
   "displayName": "docshelf",
-  "logo": "./assets/icon.png",
+  "logo": "assets/icon.png",
   "mcpServers": "./.mcp.json"
 }
